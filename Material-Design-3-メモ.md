@@ -1,9 +1,26 @@
 ## button
+### size: Xsmall
+```
+  height: 32px;
+  padding-inline: 12px;
+  border-radius: 20px;
+```
+
+### size: small
 ```
 height: 40px;
 padding-inline: 16px;
 border-radius: 20px;
 ```
+
+### size: medium
+```
+height: 56px;
+padding-inline: 24px;
+border-radius: 28px;
+```
+
+### size: large,Xlargeは割愛
 
 ## Elevation Level
 levelが上がるにつれて浮いてる感じが表現される
